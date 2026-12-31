@@ -32,3 +32,8 @@ Phase 0 is a one-time setup; phases 1 to 10 are the QA cycle.
 
 ## Current status
 The framework ships with a demo Login module that targets public practice sites (Sauce Demo and Restful Booker). The mobile specs are a scaffold that needs a real APK.
+
+## Sample report
+Demo run of the web and API tests against the public practice sites: 29 of 29 passed (31 December 2026).
+
+![Playwright HTML report showing 29 passed tests](report.png)
